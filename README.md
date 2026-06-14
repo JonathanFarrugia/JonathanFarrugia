@@ -2,9 +2,9 @@
 
 Physicist with a PhD in Applied Electromagnetism from the University of Malta.
 
-My work combines experimental research, computational modelling, scientific programming, and data-driven analysis. My doctoral research focused on dielectric spectroscopy, electromagnetic sensing, and the dielectric response of liquids and blood under hyperbaric conditions. Alongside my academic work, I have applied statistical modelling and machine learning techniques to support evidence-based decision-making.
+My work combines experimental research, computational modelling, scientific programming, statistical analysis, and machine learning. My doctoral research focused on dielectric spectroscopy, electromagnetic sensing, and the dielectric response of liquids and blood under hyperbaric conditions. Alongside my academic work, I have applied statistical modelling and machine learning techniques to support evidence-based decision-making.
 
-I was selected to participate in the **75th Lindau Nobel Laureate Meeting (Interdisciplinary, 2025)**, bringing together outstanding early-career researchers from around the world and Nobel Laureates across scientific disciplines.
+I was selected to participate in the **75th Lindau Nobel Laureate Meeting (Interdisciplinary, 2025)**, joining outstanding early-career researchers and Nobel Laureates from across scientific disciplines.
 
 ## Research Interests
 
@@ -36,7 +36,18 @@ This GitHub profile showcases selected computational projects related to:
 * Machine learning workflows
 * Scientific software development
 
-## Publications
+## Technical Skills
+
+- Python
+- MATLAB
+- R
+- CST Studio Suite
+- Data Analysis and Visualization
+- Machine Learning
+- Statistical Modelling
+- Electromagnetic Simulation and Optimization
+
+## Selected Publications
 
 Selected publications include:
 
@@ -56,7 +67,7 @@ For a complete publication list, please visit my ResearchGate, ORCID, or Google 
 
 ---
 
-*This profile serves as a portfolio of selected projects and computational tools developed throughout my research and professional work in applied electromagnetics, scientific computing, and data science.*
+*This profile showcases selected computational projects and tools developed throughout my research and professional work in applied electromagnetics, scientific computing, and data science.*
 
 
 <!--
