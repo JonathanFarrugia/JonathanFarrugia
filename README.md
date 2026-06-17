@@ -24,6 +24,19 @@ European Union Agency for Asylum (EUAA)
 
 My current work focuses on research, advanced data analysis, statistical modelling, and machine learning to support evidence-based decision-making.
 
+## Selected Projects
+
+### Applied Electromagnetics and Dielectric Spectroscopy
+
+- [Coaxial Probe Data Pipeline](https://github.com/JonathanFarrugia/coaxial-probe-data-pipeline)
+- [RF Resonator PSO Optimization](https://github.com/JonathanFarrugia/rf-resonator-pso-optimization)
+- [Stuchly–Stuchly Permittivity Extraction](https://github.com/JonathanFarrugia/stuchly-stuchly-permittivity-extraction)
+
+### Statistical Modelling and Machine Learning
+
+- [Explainable ML Training Satisfaction Modelling](https://github.com/JonathanFarrugia/explainable-ML-training-satisfaction-modelling)
+- [Interpretable Survey Modelling with GAMs](https://github.com/JonathanFarrugia/interpretable-survey-modelling-gam)
+
 ## Selected Research Areas
 
 This GitHub profile showcases selected computational projects related to:
